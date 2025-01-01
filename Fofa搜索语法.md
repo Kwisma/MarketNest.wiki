@@ -10,6 +10,10 @@ asn!="13335" && asn!="209242"：排除 Cloudflare ASN
 
 header="Forbidden" 带有Forbidden字段
 
-```
+```txt
 server=="cloudflare" && header="Forbidden" && port=="443" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && asn!="13335" && asn!="209242"
+```
+
+```txt
+server=="cloudflare" && header!="Forbidden" && port!="443" && port!="80" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && asn!="13335" && asn!="209242"
 ```
