@@ -9,9 +9,9 @@ asn=="31898" || asn=="45102" || asn=="906"：ASN（自治系统号）阿里云�
 asn!="13335" && asn!="209242"：排除 Cloudflare ASN
 
 ```txt
-server=="cloudflare" && port=="443" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && (asn!="13335" && asn!="209242")
+server=="cloudflare" && port=="443" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && (asn!="13335" || asn!="209242")
 ```
 查找tls端口的
 ```txt
-server=="cloudflare" && protocol="https" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && (asn!="13335" && asn!="209242")
+server=="cloudflare" && protocol="https" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && (asn!="13335" || asn!="209242")
 ```
