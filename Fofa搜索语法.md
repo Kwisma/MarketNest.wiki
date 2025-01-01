@@ -13,7 +13,7 @@ header="Forbidden" 带有Forbidden字段
 ```txt
 server=="cloudflare" && header="Forbidden" && port=="443" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && asn!="13335" && asn!="209242"
 ```
-
+查找tls端口的
 ```txt
-server=="cloudflare" && header!="Forbidden" && port!="443" && port!="80" && country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && asn!="13335" && asn!="209242"
+server=="cloudflare" && protocol="https" && country=="JP" && asn!="13335" && asn!="209242"
 ```
