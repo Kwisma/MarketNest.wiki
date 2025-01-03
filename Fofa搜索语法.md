@@ -1,6 +1,6 @@
 server=="cloudflare"：服务器提供商是 Cloudflare。
 
-port=="443"：服务器使用的是 443 端口（通常是 HTTPS）。
+port=="443"： 443 端口
 
 country=="JP"：服务器位于日本。
 
