@@ -1,12 +1,14 @@
+## 最多只能提取350，超出无效且浪费
+
 server=="cloudflare"：服务器提供商是 Cloudflare。
 
-port=="443"： 443 端口
+port="443"&& port!="80"： 排除 443 和 80 端口
 
 country=="JP"：服务器位于日本。
 
 asn=="31898" || asn=="45102" || asn=="906"：ASN（自治系统号）阿里云（31898） 甲骨文（45102） DMIT（906）
 
-asn!="13335" && asn!="209242"：排除 Cloudflare ASN
+asn!="13335" && asn!="209242"：排除 Cloudflare ip
 
 ```txt
 server=="cloudflare" && port!="443" && port!="80"&& country=="JP" && (asn=="31898" || asn=="45102" || asn=="906") && (asn!="13335" || asn!="209242")
