@@ -17,5 +17,5 @@ server=="cloudflare" && port!="443" && port!="80"&& country=="JP" && (asn=="3189
 360 QUAKE
 
 ```txt
-server: "cloudflare " AND NOT port: "443" AND NOT port: "80" AND country: "JP" AND (asn:"31898" OR asn:"45102" OR asn:"906" OR asn:"198100") AND (OR asn:"13335" AND OR asn:"209242")
+server: "cloudflare " AND NOT port: "443" AND NOT port: "80" AND country: "JP" AND (asn:"31898" OR asn:"45102" OR asn:"906" OR asn:"198100") AND NOT (asn:"13335" OR asn:"209242")
 ```
