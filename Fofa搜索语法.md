@@ -38,5 +38,5 @@ server: "cloudflare" AND asn:"31898"
 - 全部
 
 ```txt
-server: "cloudflare" AND NOT port: "443" AND NOT port: "80" AND country: "JP" AND NOT (asn:"13335" OR asn:"209242")
+app: "cloudflare" AND NOT port: "443" AND NOT port: "80" AND country: "JP" AND NOT (asn:"13335" OR asn:"209242")
 ```
