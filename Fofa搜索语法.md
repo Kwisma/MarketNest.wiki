@@ -24,7 +24,7 @@ server=="cloudflare" && asn=="31898"
 - 全部
 
 ```txt
-server=="cloudflare" && port!="443" && port!="80"&& country=="JP" && asn!="13335" && asn!="209242"
+server=="cloudflare" && port!="443" && port!="80" && port!="53" && country=="JP" && asn!="13335" && asn!="209242"
 ```
 
 360 QUAKE
@@ -38,5 +38,5 @@ server: "cloudflare" AND asn:"31898"
 - 全部
 
 ```txt
-app: "cloudflare" AND NOT port: "443" AND NOT port: "80" AND country: "JP" AND NOT (asn:"13335" OR asn:"209242")
+app: "cloudflare" AND NOT port: "443" AND NOT port: "80" AND NOT port: "53" AND country: "JP" AND NOT (asn:"13335" OR asn:"209242")
 ```
